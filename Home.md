@@ -7,4 +7,4 @@ Remove all white spaces.
 Remove comment lines (begining by'(').
 Uppercase lines.
 
-![](https://drive.google.com/file/d/0B5Y1gEmSHMjMT1NycUpiMVZNZTg/view?usp=sharing)
+https://lh4.googleusercontent.com/ZijhhTQlsGK3ryh9GAzGgu8YAnklIKtcnYXDLvC-Fl19xuaB6vQX4dJgBf_Nj7ZHoql5E0YEcFA=w1256-h555
