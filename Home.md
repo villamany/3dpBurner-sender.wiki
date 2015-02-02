@@ -10,4 +10,6 @@ This application try to maintain the 127 bytes of GRBL RX buffer full, as recome
 
      Uppercase lines.
 
+Requires Net Framework 4.0+
+
 ![screenshot](http://i146.photobucket.com/albums/r247/villamany/3dpBurnerForum/Portapapeles-1_zpsuiuflgmw.jpg)
