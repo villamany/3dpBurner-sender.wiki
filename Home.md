@@ -7,4 +7,4 @@ Remove all white spaces.
 Remove comment lines (begining by'(').
 Uppercase lines.
 
-http://i146.photobucket.com/albums/r247/villamany/3dpBurnerForum/Portapapeles-1_zpsuiuflgmw.jpg
+![screenshot](http://i146.photobucket.com/albums/r247/villamany/3dpBurnerForum/Portapapeles-1_zpsuiuflgmw.jpg)
