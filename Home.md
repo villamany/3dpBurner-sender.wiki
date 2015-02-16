@@ -12,4 +12,4 @@ This application try to maintain the 127 bytes of GRBL RX buffer full, as recome
 
 Requires .Net Framework 4+
 
-![screenshot](http://i146.photobucket.com/albums/r247/villamany/3dpBurnerForum/Portapapeles-1_zpsuiuflgmw.jpg)
+![](http://i146.photobucket.com/albums/r247/villamany/3dpBurnerForum/v0.2_zpsly9sf0ys.jpg)
