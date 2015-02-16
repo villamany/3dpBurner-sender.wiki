@@ -5,7 +5,7 @@
 It has profiles for control 2 axis lasers, 3 axis lasers and 3 axis milling machines.
 3dpBurner Sender try to maintain the 127 bytes of GRBL RX buffer full, as recomended on GRBL Wiki page (uses the advanced character counting streaming protocol).
 
-3dpBurner-Sender also do the next jobs for minimize the streaming data before sending a file:
+3dpBurner-Sender also do the next jobs before sending a file, for minimizing the streaming data count:
 
      -Remove all white spaces from Gcode lines.
 
